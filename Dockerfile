@@ -5,7 +5,7 @@
 # ever set in Coolify, Vite would embed it in the client bundle, so
 # do NOT set it as a build secret unless the owner explicitly accepts
 # that the key becomes visible in the served JavaScript.
-FROM node:20-alpine AS build
+FROM node:20-slim AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
