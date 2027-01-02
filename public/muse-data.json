@@ -291,10 +291,10 @@
       "agentId": "sonia",
       "cachedInputTokens": 0,
       "id": "token-observer",
-      "inputTokens": 28641732870,
-      "outputTokens": 104361587,
+      "inputTokens": 28648436844,
+      "outputTokens": 104383239,
       "report": "Token observer: cumulative totals from all Muse chats, updated from muse.db",
-      "timestamp": "2027-01-02T01:09:27.985370Z",
+      "timestamp": "2027-01-02T02:09:26.429462Z",
       "type": "milestone",
       "workspaceId": "the-delegation"
     },
@@ -533,7 +533,7 @@
       "workspaceId": "legacy-cms"
     }
   ],
-  "generatedAt": "2027-01-02T01:09:27.985405Z",
+  "generatedAt": "2027-01-02T02:09:26.429507Z",
   "note": "View-only snapshot. Main agent S.O.N.I.A coordinates all workspaces; subagents are role-named per workspace. No agent is started, commanded, or approved from this dashboard. Control stays in Muse chat.",
   "source": "live",
   "sourceLabel": "LIVE — real Muse event feed, updated via the git-based bridge. View-only: control stays in Muse chat.",
@@ -785,8 +785,8 @@
   ],
   "tokenUsage": {
     "cachedInputTokens": 0,
-    "inputTokens": 28641732870,
-    "outputTokens": 104361587
+    "inputTokens": 28648436844,
+    "outputTokens": 104383239
   },
   "version": 1,
   "workspaces": [
